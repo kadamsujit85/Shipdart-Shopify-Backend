@@ -1,0 +1,1 @@
+import{r as t,j as r}from"./index-7zqVQZSl.js";import"@shopify/app-bridge";function i(){return t.useEffect(()=>{console.log("Checking karna ji"),window.top.location.href="https://app.shipdartexpress.com"},[]),r.jsx("p",{children:"Redirecting..."})}export{i as default};
